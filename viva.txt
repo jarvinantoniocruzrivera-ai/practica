@@ -1,0 +1,4 @@
+m1=int(input("ingrese su numero 1: ")
+m2=int(input("ingrese su numero 2: ")
+suma=m1+m2
+print(f"el valor de su suma es: {suma}")
